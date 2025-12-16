@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Local Event Discovery</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+<header class="header">
+  <h1>Eventify</h1>
+  <button class="menu-btn" aria-label="Open Menu">☰</button>
+</header>
+
+<nav class="nav" id="navMenu">
+  <a href="#home">Home</a>
+  <a href="#categories">Categories</a>
+  <a href="#events">Events</a>
+  <a href="#search">Search</a>
+  <a href="#myevents">My Events</a>
+  <a href="#profile">Profile</a>
+</nav>
+
+<main>
+
+<!-- 1. Home -->
+<section id="home">
+  <h2>Discover Events Near You</h2>
+  <p>Find workshops, tech meetups, and cultural events.</p>
+</section>
+
+<!-- 2. Categories -->
+<section id="categories">
+  <h2>Categories</h2>
+  <div class="grid">
+    <div class="card">Tech Workshop</div>
+    <div class="card">Music Night</div>
+    <div class="card">UI/UX Bootcamp</div>
+    
+  </div>
+</section>
+
+<!-- 3. Event List -->
+<section id="events">
+  <h2>Upcoming Events</h2>
+
+  <article class="event-card">
+    <img src="images/tech workshop.jpg "alt="Tech workshop" />
+    <h3>Tech Workshop</h3>
+    <p>Date: 10 Mar 2026</p>
+    <button onclick="openRegister()">Register</button>
+  </article>
+
+  <article class="event-card">
+    <img src="images/music night.jpg" alt="Cultural fest" />
+    <h3>Music Night</h3>
+    <p>Date: 18 Sept 2026</p>
+    <button onclick="openRegister()">Register</button>
+  </article>
+  <article class="event-card">
+    <img src="images/Bootcamp.jpeg" alt="Bootcamp" />
+    <h3>UI/UX Bootcamp</h3>
+    <p>Date: 25 Mar 2026</p>
+    <button onclick="openRegister()">Register</button>
+  </article>
+</section>
+
+<!-- 4. Event Details -->
+<section id="details">
+  <h2>Event Details</h2>
+  <p>This event focuses on skill development and networking.This <b>Tech Workshop</b> is designed for students and beginners who want to build a strong foundation in frontend development. The session covers modern web technologies and practical coding exercises.<b>Music Night</b> is a fun-filled entertainment event featuring live performances and DJ music. It offers a perfect break from routine and a chance to enjoy music with friends.The <b>UI/UX Bootcamp</b> is an intensive one-day program focused on user interface and user experience design. Participants will learn design thinking and hands-on tools used by professionals.</p>
+</section>
+
+<!-- 5. Register -->
+<section id="register">
+  <h2>Register for Event</h2>
+  <form id="registerForm">
+    <label>
+      Name
+      <input type="text" id="name" required />
+    </label>
+
+    <label>
+      Email
+      <input type="email" id="email" required />
+    </label>
+
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<!-- 6. Search -->
+<section id="search">
+  <h2>Search Events</h2>
+  <input type="text" placeholder="Search by name..." />
+</section>
+
+<!-- 7. My Events -->
+<section id="myevents">
+  <h2>My Events</h2>
+  <p>You have registered for 1 event.</p>
+</section>
+
+<!-- 8. Notifications -->
+<section id="notifications">
+  <h2>Notifications</h2>
+  <p>No new notifications</p>
+</section>
+
+<!-- 9. Profile -->
+<section id="profile">
+  <h2>Profile</h2>
+  <p>Name: User</p>
+  <p>Email: user@email.com</p>
+</section>
+
+<!-- 10. Settings -->
+<section id="settings">
+  <h2>Settings</h2>
+  <p>Dark mode, notifications, privacy</p>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2025 Eventify</p>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
